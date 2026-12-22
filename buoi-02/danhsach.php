@@ -1,5 +1,5 @@
 <?php
-// Tao mang 5 sinh vien
+
 $students = [
     ["name" => "Tran Tuan Vuong", "class" => "CNTT1", "A11" => 9, "A12" => 8, "A2" => 9],
     ["name" => "Nguyen Van An", "class" => "CNTT1", "A11" => 7, "A12" => 8, "A2" => 7],
@@ -8,12 +8,12 @@ $students = [
     ["name" => "Pham Thi Hoa", "class" => "CNTT1", "A11" => 8, "A12" => 9, "A2" => 8]
 ];
 
-// Ham tinh diem tong ket
+
 function tinhDiem($A11, $A12, $A2) {
     return $A11 * 0.3 + $A12 * 0.3 + $A2 * 0.4;
 }
 
-// Ham phan loai
+
 function phanLoai($diem) {
     if ($diem >= 8) {
         return "Gioi";
